@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winter Collection - Fashion Sale 2025</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', 'Arial', sans-serif;
+            background: #ffffff;
+            color: #000;
+            overflow-x: hidden;
+        }
+
+        /* Clean Minimalist Background Pattern */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(0deg, transparent 24%, rgba(0, 0, 0, 0.02) 25%, rgba(0, 0, 0, 0.02) 26%, transparent 27%, transparent 74%, rgba(0, 0, 0, 0.02) 75%, rgba(0, 0, 0, 0.02) 76%, transparent 77%, transparent),
+                linear-gradient(90deg, transparent 24%, rgba(0, 0, 0, 0.02) 25%, rgba(0, 0, 0, 0.02) 26%, transparent 27%, transparent 74%, rgba(0, 0, 0, 0.02) 75%, rgba(0, 0, 0, 0.02) 76%, transparent 77%, transparent);
+            background-size: 50px 50px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Header */
+        .header {
+            background: #ffffff;
+            border-bottom: 1px solid #e0e0e0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .promo-bar {
+            background: #000;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        .promo-bar span {
+            color: #ff6b6b;
+            font-weight: bold;
+        }
+
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            color: #000;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            color: #000;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            transition: all 0.2s;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-menu a:hover {
+            color: #ff6b6b;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .search-icon,
+        .user-icon {
+            font-size: 22px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .search-icon:hover,
+        .user-icon:hover {
+            transform: scale(1.1);
+        }
+
+        .cart-button {
+            background: #000;
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 0;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+        }
+
+        .cart-button:hover {
+            background: #ff6b6b;
+        }
+
+        .cart-badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #ff6b6b;
+            color: white;
+            border-radius: 50%;
+            width: 22px;
+            height: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 80px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '❄';
+            position: absolute;
+            font-size: 300px;
+            opacity: 0.05;
+            top: -50px;
+            left: 10%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '❄';
+            position: absolute;
+            font-size: 200px;
+            opacity: 0.05;
+            bottom: -30px;
+            right: 15%;
+            animation: float 8s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 8px 20px;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: 72px;
+            font-weight: 900;
+            color: #000;
+            margin-bottom: 20px;
+            letter-spacing: -2px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        .cta-button {
+            background: #000;
+            color: white;
+            border: 2px solid #000;
+            padding: 18px 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-button:hover {
+            background: white;
+            color: #000;
+        }
+
+        /* Products Section */
+        .products-section {
+            max-width: 1400px;
+            margin: 80px auto;
+            padding: 0 40px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-tag {
+            color: #ff6b6b;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 48px;
+            font-weight: 900;
+            color: #000;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            color: #666;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: #fff;
+            overflow: hidden;
+            transition: all 0.3s;
+            border: 1px solid #e0e0e0;
+            position: relative;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .product-image-wrapper {
+            position: relative;
+            overflow: hidden;
+            background: #f5f5f5;
+            aspect-ratio: 3/4;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover .product-image {
+            transform: scale(1.05);
+        }
+
+        .sale-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: #ff6b6b;
+            color: white;
+            padding: 8px 16px;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            z-index: 1;
+        }
+
+        .wishlist-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: white;
+            border: none;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+            z-index: 1;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .wishlist-btn:hover {
+            background: #ff6b6b;
+            color: white;
+            transform: scale(1.1);
+        }
+
+        .product-details {
+            padding: 25px;
+        }
+
+        .product-category {
+            color: #999;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .product-name {
+            font-size: 20px;
+            font-weight: 700;
+            color: #000;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .product-description {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .price-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .current-price {
+            font-size: 28px;
+            font-weight: 900;
+            color: #000;
+        }
+
+        .old-price {
+            font-size: 18px;
+            color: #999;
+            text-decoration: line-through;
+        }
+
+        .discount-tag {
+            background: #000;
+            color: white;
+            padding: 4px 10px;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        .product-actions {
+            display: flex;
+            gap: 12px;
+        }
+
+        .qty-selector {
+            display: flex;
+            align-items: center;
+            border: 1px solid #e0e0e0;
+        }
+
+        .qty-btn {
+            background: white;
+            border: none;
+            width: 40px;
+            height: 45px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: #000;
+        }
+
+        .qty-btn:hover {
+            background: #f5f5f5;
+        }
+
+        .qty-display {
+            width: 45px;
+            text-align: center;
+            font-weight: 600;
+            border-left: 1px solid #e0e0e0;
+            border-right: 1px solid #e0e0e0;
+        }
+
+        .add-cart-btn {
+            flex: 1;
+            background: #000;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .add-cart-btn:hover {
+            background: #ff6b6b;
+        }
+
+        /* Cart Modal */
+        .cart-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cart-modal.active {
+            display: flex;
+        }
+
+        .cart-container {
+            background: white;
+            width: 90%;
+            max-width: 600px;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            animation: slideIn 0.3s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .cart-header {
+            background: #000;
+            color: white;
+            padding: 25px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cart-header h2 {
+            font-size: 24px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 30px;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            transition: all 0.2s;
+        }
+
+        .close-btn:hover {
+            transform: rotate(90deg);
+        }
+
+        .cart-body {
+            flex: 1;
+            overflow-y: auto;
+            padding: 30px;
+        }
+
+        .cart-empty {
+            text-align: center;
+            padding: 80px 20px;
+            color: #999;
+        }
+
+        .cart-empty-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+
+        .cart-item {
+            display: flex;
+            gap: 20px;
+            padding: 20px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .cart-item-image {
+            width: 100px;
+            height: 130px;
+            object-fit: cover;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-name {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .cart-item-price {
+            font-size: 18px;
+            font-weight: 700;
+            color: #000;
+            margin-bottom: 10px;
+        }
+
+        .cart-item-qty {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .remove-btn {
+            background: none;
+            border: 1px solid #000;
+            color: #000;
+            padding: 8px 16px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            transition: all 0.2s;
+        }
+
+        .remove-btn:hover {
+            background: #000;
+            color: white;
+        }
+
+        .cart-footer {
+            padding: 30px;
+            border-top: 2px solid #e0e0e0;
+            background: #f9f9f9;
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            background: #000;
+            color: white;
+            border: none;
+            padding: 18px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .checkout-btn:hover {
+            background: #ff6b6b;
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            top: 100px;
+            right: -400px;
+            background: #000;
+            color: white;
+            padding: 20px 30px;
+            font-weight: 600;
+            z-index: 3000;
+            transition: all 0.4s;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .toast.show {
+            right: 40px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #000;
+            color: white;
+            padding: 60px 40px 30px;
+            margin-top: 100px;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            font-size: 16px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer-section a,
+        .footer-section p {
+            color: #999;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 12px;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #333;
+            color: #666;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 42px;
+            }
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Promo Bar -->
+    <div class="promo-bar">
+        ❄️ WINTER SALE: UP TO <span>50% OFF</span> ON ALL WINTER ITEMS | FREE SHIPPING ON ORDERS OVER $100
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">WINTER WEAR</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#winter">Winter Sale</a></li>
+                <li><a href="#new">New In</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="header-actions">
+                <span class="search-icon">🔍</span>
+                <span class="user-icon">👤</span>
+                <button class="cart-button" onclick="openCart()">
+                    Cart
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-tag">Winter Collection 2025</div>
+            <h1>WINTER SALE</h1>
+            <p>Stay warm with up to 50% off on coats, hoodies, jackets & gloves</p>
+            <button class="cta-button" onclick="document.getElementById('winter').scrollIntoView({behavior: 'smooth'})">
+                Shop Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="winter">
+        <div class="section-header">
+            <div class="section-tag">Limited Time Offer</div>
+            <h2 class="section-title">Winter Essentials</h2>
+            <p class="section-subtitle">Premium quality winter wear at unbeatable prices</p>
+        </div>
+
+        <div class="products-grid">
+            <!-- Product 1: Long Coat -->
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="https://i.postimg.cc/zHrTSYFQ/image.png" 
+                         alt="Women's Winter Long Coat" 
+                         class="product-image">
+                    <div class="sale-badge">50% OFF</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-details">
+                    <div class="product-category">Outerwear</div>
+                    <h3 class="product-name">Women's Winter Long Coat</h3>
+                    <p class="product-description">
+                        Premium wool blend coat with elegant design. Perfect for cold weather with warm insulation.
+                    </p>
+                    <div class="price-row">
+                        <span class="current-price">$149.99</span>
+                        <span class="old-price">$299.99</span>
+                        <span class="discount-tag">SAVE $150</span>
+                    </div>
+                    <div class="product-actions">
+                        <div class="qty-selector">
+                            <button class="qty-btn" onclick="changeQty(0, -1)">−</button>
+                            <span class="qty-display" id="qty0">1</span>
+                            <button class="qty-btn" onclick="changeQty(0, 1)">+</button>
+                        </div>
+                        <button class="add-cart-btn" onclick="addToCart(0)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2: Hoodie -->
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="https://i.postimg.cc/YGX5CYQw/image.png" 
+                         alt="Premium Winter Hoodie" 
+                         class="product-image">
+                    <div class="sale-badge">40% OFF</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-details">
+                    <div class="product-category">Casual Wear</div>
+                    <h3 class="product-name">Premium Winter Hoodie</h3>
+                    <p class="product-description">
+                        Ultra-soft fleece hoodie with adjustable drawstring. Perfect for layering or casual wear.
+                    </p>
+                    <div class="price-row">
+                        <span class="current-price">$79.99</span>
+                        <span class="old-price">$129.99</span>
+                        <span class="discount-tag">SAVE $50</span>
+                    </div>
+                    <div class="product-actions">
+                        <div class="qty-selector">
+                            <button class="qty-btn" onclick="changeQty(1, -1)">−</button>
+                            <span class="qty-display" id="qty1">1</span>
+                            <button class="qty-btn" onclick="changeQty(1, 1)">+</button>
+                        </div>
+                        <button class="add-cart-btn" onclick="addToCart(1)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3: Jacket -->
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="https://i.postimg.cc/w3Qt0vHS/image.png" 
+                         alt="Winter Jacket" 
+                         class="product-image">
+                    <div class="sale-badge">45% OFF</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-details">
+                    <div class="product-category">Outerwear</div>
+                    <h3 class="product-name">Insulated Winter Jacket</h3>
+                    <p class="product-description">
+                        Waterproof winter jacket with thermal insulation. Keeps you warm in extreme conditions.
+                    </p>
+                    <div class="price-row">
+                        <span class="current-price">$119.99</span>
+                        <span class="old-price">$219.99</span>
+                        <span class="discount-tag">SAVE $100</span>
+                    </div>
+                    <div class="product-actions">
+                        <div class="qty-selector">
+                            <button class="qty-btn" onclick="changeQty(2, -1)">−</button>
+                            <span class="qty-display" id="qty2">1</span>
+                            <button class="qty-btn" onclick="changeQty(2, 1)">+</button>
+                        </div>
+                        <button class="add-cart-btn" onclick="addToCart(2)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4: Gloves -->
+            <div class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="https://i.postimg.cc/3kdd8FGz/image.png" 
+                         alt="Winter Gloves" 
+                         class="product-image">
+                    <div class="sale-badge">35% OFF</div>
+                    <button class="wishlist-btn">♡</button>
+                </div>
+                <div class="product-details">
+                    <div class="product-category">Accessories</div>
+                    <h3 class="product-name">Premium Winter Gloves</h3>
+                    <p class="product-description">
+                        Touchscreen-compatible winter gloves with thermal lining. Stylish and functional.
+                    </p>
+                    <div class="price-row">
+                        <span class="current-price">$29.99</span>
+                        <span class="old-price">$45.99</span>
+                        <span class="discount-tag">SAVE $16</span>
+                    </div>
+                    <div class="product-actions">
+                        <div class="qty-selector">
+                            <button class="qty-btn" onclick="changeQty(3, -1)">−</button>
+                            <span class="qty-display" id="qty3">1</span>
+                            <button class="qty-btn" onclick="changeQty(3, 1)">+</button>
+                        </div>
+                        <button class="add-cart-btn" onclick="addToCart(3)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-container">
+            <div class="cart-header">
+                <h2>Shopping Cart</h2>
+                <button class="close-btn" onclick="closeCart()">×</button>
+            </div>
+            <div class="cart-body" id="cartBody">
+                <div class="cart-empty">
+                    <div class="cart-empty-icon">🛒</div>
+                    <h3>Your cart is empty</h3>
+                    <p>Start shopping now!</p>
+                </div>
+            </div>
+            <div class="cart-footer" id="cartFooter" style="display: none;">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="totalAmount">$0.00</span>
+                </div>
+                <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">✓ Added to cart!</div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <a href="#">Contact Us</a>
+                <a href="#">Shipping Info</a>
+                <a href="#">Returns & Exchanges</a>
+                <a href="#">Size Guide</a>
+            </div>
+            <div class="footer-section">
+                <h3>About</h3>
+                <a href="#">Our Story</a>
+                <a href="#">Sustainability</a>
+                <a href="#">Careers</a>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Winter Wear. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        var products = [
+            {
+                id: 0,
+                name: "Women's Winter Long Coat",
+                price: 149.99,
+                image: "https://i.postimg.cc/zHrTSYFQ/image.png"
+            },
+            {
+                id: 1,
+                name: "Premium Winter Hoodie",
+                price: 79.99,
+                image: "https://i.postimg.cc/YGX5CYQw/image.png"
+            },
+            {
+                id: 2,
+                name: "Insulated Winter Jacket",
+                price: 119.99,
+                image: "https://i.postimg.cc/w3Qt0vHS/image.png"
+            },
+            {
+                id: 3,
+                name: "Premium Winter Gloves",
+                price: 29.99,
+                image: "https://i.postimg.cc/3kdd8FGz/image.png"
+            }
+        ];
+
+        var quantities = [1, 1, 1, 1];
+        var cart = [];
+
+        function changeQty(id, delta) {
+            quantities[id] = Math.max(1, quantities[id] + delta);
+            document.getElementById('qty' + id).textContent = quantities[id];
+        }
+
+        function addToCart(id) {
+            var product = products[id];
+            var qty = quantities[id];
+
+            var existing = null;
+            for (var i = 0; i < cart.length; i++) {
+                if (cart[i].id === id) {
+                    existing = cart[i];
+                    break;
+                }
+            }
+
+            if (existing) {
+                existing.quantity += qty;
+            } else {
+                cart.push({
+                    id: id,
+                    name: product.name,
+                    price: product.price,
+                    image: product.image,
+                    quantity: qty
+                });
+            }
+
+            updateCart();
+            showToast();
+            quantities[id] = 1;
+            document.getElementById('qty' + id).textContent = 1;
+        }
+
+        function updateCart() {
+            var count = 0;
+            for (var i = 0; i < cart.length; i++) {
+                count += cart[i].quantity;
+            }
+            document.getElementById('cartBadge').textContent = count;
+
+            var body = document.getElementById('cartBody');
+            var footer = document.getElementById('cartFooter');
+            var total = document.getElementById('totalAmount');
+
+            if (cart.length === 0) {
+                body.innerHTML = '<div class="cart-empty"><div class="cart-empty-icon">🛒</div><h3>Your cart is empty</h3><p>Start shopping now!</p></div>';
+                footer.style.display = 'none';
+            } else {
+                var html = '';
+                for (var j = 0; j < cart.length; j++) {
+                    var item = cart[j];
+                    html += '<div class="cart-item">';
+                    html += '<img src="' + item.image + '" class="cart-item-image" alt="' + item.name + '">';
+                    html += '<div class="cart-item-info">';
+                    html += '<div class="cart-item-name">' + item.name + '</div>';
+                    html += '<div class="cart-item-price">$' + item.price.toFixed(2) + '</div>';
+                    html += '<div class="cart-item-qty">Qty: ' + item.quantity + '</div>';
+                    html += '</div>';
+                    html += '<button class="remove-btn" onclick="removeItem(' + item.id + ')">Remove</button>';
+                    html += '</div>';
+                }
+                body.innerHTML = html;
+
+                var sum = 0;
+                for (var k = 0; k < cart.length; k++) {
+                    sum += cart[k].price * cart[k].quantity;
+                }
+                total.textContent = '$' + sum.toFixed(2);
+                footer.style.display = 'block';
+            }
+        }
+
+        function removeItem(id) {
+            var newCart = [];
+            for (var i = 0; i < cart.length; i++) {
+                if (cart[i].id !== id) {
+                    newCart.push(cart[i]);
+                }
+            }
+            cart = newCart;
+            updateCart();
+        }
+
+        function openCart() {
+            document.getElementById('cartModal').classList.add('active');
+        }
+
+        function closeCart() {
+            document.getElementById('cartModal').classList.remove('active');
+        }
+
+        function showToast() {
+            var toast = document.getElementById('toast');
+            toast.classList.add('show');
+            setTimeout(function() {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        function checkout() {
+            if (cart.length === 0) return;
+            var total = 0;
+            for (var i = 0; i < cart.length; i++) {
+                total += cart[i].price * cart[i].quantity;
+            }
+            alert('Thank you for your purchase!\n\nTotal: $' + total.toFixed(2) + '\n\nYour winter essentials are on the way!');
+            cart = [];
+            updateCart();
+            closeCart();
+        }
+
+        document.getElementById('cartModal').addEventListener('click', function(e) {
+            if (e.target.id === 'cartModal') {
+                closeCart();
+            }
+        });
+    </script>
+</body>
+</html>
